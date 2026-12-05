@@ -7,15 +7,49 @@ published: false
 ---
 ## はじめに
 
-クラス設計の5つの原則の頭文字をまとめた **「SOLID」** ですが、
+- **S**ingle Responsibility Principle = 単一責任の原則
+- **O**pen Closed Principle = 開放閉鎖の原則
+- **L**iskov Substitution Principle = リスコフの置換原則
+- **I**nterface Segregation Principle = インターフェース分離の原則
+- **D**ependency Inversion Principle = 依存性逆転の原則
 
-todo
+クラス設計の5つの原則の頭文字をまとめた **「SOLID」** ですが、ハッキリ言ってかなり分かりにくいので解説します。
+
+## まず押さえておきたいポイント
+
+5つの原則がそれぞれどういうものなのか、という話をする前に、「SOLID」を理解する上でまず押さえておかないといけないポイントが2つあります。
+
+### 「ルール」ではない
+
+1つ目は、「原則」という言葉が使われているが、これは絶対的に守らなければいけない「ルール」という意味ではない、ということです。
+
+もし仮に、5つの原則に従っていないクラス設計やコードを書いたとしても、イコール致命的な問題がある、ということにはなりません。
+ここでいう「原則」は、基本的にはこうした方が良いよ、という「アイディア」や「ノウハウ」と捉えてください。
+
+### todo 5つの原則は同列ではない
+
+## 基本方針
+
+todo O
+
+## 細かな話
+
+todo S
+todo I
+todo L
+
+## 大きな話
+
+todo D
+
+## まとめ
 
 ## 参考資料
 
 - [The Principles of OOD](http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod) (Uncle Bob, 2005)
+- [Getting a SOLID start.](https://sites.google.com/site/unclebobconsultingllc/getting-a-solid-start) (Uncle Bob, 2009)
 
-todo
+todo 他にもあるので追加する
 
 ---
 
