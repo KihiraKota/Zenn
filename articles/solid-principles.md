@@ -54,6 +54,10 @@ published: false
 
 ### S: 単一責任の原則
 
+> THERE SHOULD NEVER BE MORE THAN ONE REASON FOR A CLASS TO CHANGE.
+> 
+> クラスを変更する理由が複数あってはならない。
+
 todo
 
 ### I: インターフェース分離の原則
