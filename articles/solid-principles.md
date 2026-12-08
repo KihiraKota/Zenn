@@ -40,25 +40,50 @@ published: false
 
 ## 基本方針
 
-todo O
+### O: 開放閉鎖の原則
+
+> SOFTWARE ENTITIES (CLASSES, MODULES, FUNCTIONS, ETC.) SHOULD BE OPEN FOR EXTENSION, BUT CLOSED FOR MODIFICATION.
+> 
+> 訳: ソフトウェアの構成要素（クラス、モジュール、関数など）は、拡張に対して開かれており、修正に対して閉じられていなければならない。
+
+「開かれている」「閉じられている」という言い回しが分かりにくいですが、要は **既存のコードを修正しなくても、機能を拡張できるようにしましょう** ということです。
+
+todo
+
+> Of all the principles of object oriented design, this is the most important.
 
 ## 小規模な話
 
-todo S
-todo I
+### S: 単一責任の原則
+
+todo
+
+### I: インターフェース分離の原則
+
+todo
 
 ## 中規模な話
 
-todo L
+### L: リスコフの置換原則
+
+todo
 
 ## 大規模な話
 
-todo D
+### D: 依存性逆転の原則
+
+todo
 
 ## まとめ
 
 ## 参考資料
 
+- [SRP: The Single Responsibility Principle](https://objectmentor.com/resources/articles/srp.pdf)
+- [The Open-Closed Principle](https://objectmentor.com/resources/articles/ocp.pdf)
+- [The Liskov Substitution Principle](https://objectmentor.com/resources/articles/lsp.pdf)
+- [The Interface Segregation Principle](https://objectmentor.com/resources/articles/isp.pdf)
+- [The Dependency Inversion Principle](https://objectmentor.com/resources/articles/dip.pdf)
+- [Design Principles and Design Patterns](https://objectmentor.com/resources/articles/Principles_and_Patterns.pdf) (Robert C. Martin, 2000)
 - [The Principles of OOD](http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod) (Uncle Bob, 2005)
 - [Getting a SOLID start.](https://sites.google.com/site/unclebobconsultingllc/getting-a-solid-start) (Uncle Bob, 2009)
 
