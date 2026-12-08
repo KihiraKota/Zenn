@@ -43,14 +43,12 @@ published: false
 ### O: 開放閉鎖の原則
 
 > SOFTWARE ENTITIES (CLASSES, MODULES, FUNCTIONS, ETC.) SHOULD BE OPEN FOR EXTENSION, BUT CLOSED FOR MODIFICATION.
-> 
+>
 > 訳: ソフトウェアの構成要素（クラス、モジュール、関数など）は、拡張に対して開かれており、修正に対して閉じられていなければならない。
 
-「開かれている」「閉じられている」という言い回しが分かりにくいですが、要は **既存のコードを修正しなくても、機能を拡張できるようにしましょう** ということです。
+「開かれている」「閉じられている」という言い回しが分かりにくいですが、要は **機能を拡張するときに、既存のコードを修正しなくてもいいようにしましょう** ということです。
 
-todo
-
-> Of all the principles of object oriented design, this is the most important.
+これが「SOLID」全体の基本方針で、他の原則の根底にある考え方です。他の原則はすべてこの基本方針に従って、じゃあ具体的にはどうするべきか、という話をしています。
 
 ## 小規模な話
 
