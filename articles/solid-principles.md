@@ -30,7 +30,7 @@ published: false
 
 2つ目は、5つの原則は同列のものではない、ということです。
 
-災害時の「おかし」であれば、「おさない」「かけない」「しゃべらない」はどれも同じレベルで災害時にやってはいけないことを表す同列のものになりますが、「SOLID」の場合は前後や主従といった関係があります。
+避難訓練の「おかし」であれば、「おさない」「かけない」「しゃべらない」はどれも災害時に同じレベルでやってはいけないことを表す同列のものになりますが、「SOLID」の場合は前後や主従といった関係があります。
 具体的には以下のような関係になりますので、この順番で解説を進めます。
 
 1. 基本方針: O
@@ -48,7 +48,7 @@ published: false
 
 「開かれている」「閉じられている」という言い回しが分かりにくいですが、要は **機能を拡張するときに、既存のコードを修正しなくてもいいようにしましょう** ということです。
 
-todo 機能を拡張、というのがどういうものなのかを説明したほうがいいかも。ザックリ言うと、できることを増やしたいとき、って感じのはず。
+todo 機能を拡張、というのがどういうものなのかを説明したほうがいいかも。ザックリ言うと、できることを増やしたいとき、って感じのはず。対応できるものの種類を増やしたい、とか。
 
 これが「SOLID」全体の基本方針で、他の原則の根底にある考え方です。他の原則はすべてこの基本方針に従って、じゃあ具体的にはどうするべきか、という話をしています。
 
@@ -84,15 +84,32 @@ todo 機能を拡張、というのがどういうものなのかを説明した
 
 ### L: リスコフの置換原則
 
-todo
+> FUNCTIONS THAT USE POINTERS OR REFERENCES TO BASE CLASSES MUST BE ABLE TO USE OBJECTS OF DERIVED CLASSES WITHOUT KNOWING IT.
+> 
+> 訳: 基底クラスへのポインタや参照を使用する関数は、それを知ることなく派生クラスのオブジェクトを使用できなければならない。
+
+クラスやインターフェースの利用者と、派生クラスや実装クラスとの関係性についての話をしています。
+
+意味合いとしては、 **基底クラス(or インターフェース)のことだけを知っていれば、派生クラス(or 実装クラス)のことを知らなくても使えるようにしましょう** というものです。
+
+todo ちゃんとした図を入れる
 
 ## 大規模な話
 
 ### D: 依存性逆転の原則
 
+> A. HIGH LEVEL MODULES SHOULD NOT DEPEND UPON LOW LEVEL MODULES. BOTH SHOULD DEPEND UPON ABSTRACTIONS.
+> B. ABSTRACTIONS SHOULD NOT DEPEND UPON DETAILS. DETAILS SHOULD DEPEND UPON ABSTRACTIONS.
+> 
+> 訳:
+> A. 上位モジュールは下位モジュールに依存するべきではない。両者は抽象に依存するべきである。
+> B. 抽象は詳細に依存するべきではない。詳細は抽象に依存するべきである。
+
 todo
 
 ## まとめ
+
+todo
 
 ## 参考資料
 
@@ -104,8 +121,6 @@ todo
 - [Design Principles and Design Patterns](https://objectmentor.com/resources/articles/Principles_and_Patterns.pdf) (Robert C. Martin, 2000)
 - [The Principles of OOD](http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod) (Uncle Bob, 2005)
 - [Getting a SOLID start.](https://sites.google.com/site/unclebobconsultingllc/getting-a-solid-start) (Uncle Bob, 2009)
-
-todo 他にもあるので追加する
 
 ---
 
