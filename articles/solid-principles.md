@@ -122,13 +122,13 @@ published: false
 
 #### 逆転前
 
-todo 図
+![依存性逆転の原則 逆転前](/images/solid-principles-d1.png)
 
 todo 説明
 
 #### 逆転後
 
-todo 図
+![依存性逆転の原則 逆転後](/images/solid-principles-d2.png)
 
 todo 説明
 
