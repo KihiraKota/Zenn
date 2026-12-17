@@ -131,11 +131,24 @@ published: false
 1. ドメイン層の「ユーザーを作成する」がインフラ層の「MySqlService」に保存するデータを渡す
 1. インフラ層の「MySqlService」がMySQLのDBにデータを保存する
 
-これは上記のような処理の流れと依存の向きが一致した関係になるのですが、もしここでユーザーのデータの保存先をMySQLからPostgreSQLに切り替える場合、インフラ層の「PostgreSqlService」に合わせてドメイン層の「ユーザーを作成する」のコードも変更する必要があります。
+これは上記のような処理の流れと依存の向きが一致した関係になるのですが、もしここでユーザーのデータの保存先をMySQLからPostgreSQLに切り替える場合、インフラ層の「PostgreSqlService」に合わせてドメイン層の「ユーザーを作成する」のコードも修正する必要があります。
 
 #### 逆転後
 
 ![依存性逆転の原則 逆転後](/images/solid-principles-d2.png)
+
+この問題は、ユーザーを何らかの方法で保存する、という抽象的なインターフェース「UserRepository」を用意することで解決できます。
+データの保存先がMySQLの場合は「MySQL版UserRepository」、データの保存先がPostgreSQLの場合は「PostgreSQL版UserRepository」に置き換わるが、ドメイン層の「ユーザーを作成する」はどちらの場合でも同じように使うことができる。このような状態になっていれば、データの保存先が切り替わってもドメイン層の「ユーザーを作成する」のコードを修正する必要はありません。
+
+
+ドメイン層の「ユーザーを作成する」は具体的にどうやってユーザーを保存するのかは知らないが、「UserRepository」の実装クラスである「MySQL版UserRepository」も「PostgreSQL版UserRepository」も同じように使える、、
+
+
+インフラ層は「UserRepository」というものがあることを知っていて、
+て、具体的にどうやってユーザーを保存するのかという「MySQL版UserRepository」や「PostgreSQL版UserRepository」のことは知らないが、どちらに置き換わっても同じよう使える、
+
+
+
 
 todo 説明
 
