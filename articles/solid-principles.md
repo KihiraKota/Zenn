@@ -1,9 +1,9 @@
 ---
-title: "SOLID" # SOLIDがよく分からない？とりあえずこれを読め！
+title: "SOLID原則の全体像を掴もう！"
 emoji: "🧊"
 type: "tech" # tech: 技術記事 / idea: アイデア
-topics: [solid原則]
-published: false
+topics: [solid原則, オブジェクト指向設計, アプリケーションアーキテクチャ, ソフトウェアアーキテクチャ]
+published: true
 ---
 ## はじめに
 
