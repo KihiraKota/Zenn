@@ -1,5 +1,5 @@
 ---
-title: "SOLID原則の全体像を掴もう！"
+title: "SOLID原則は「S→O→L→I→D」の順に見るから分かりにくい"
 emoji: "🧊"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: [solid原則, オブジェクト指向設計, アプリケーションアーキテクチャ, ソフトウェアアーキテクチャ]
