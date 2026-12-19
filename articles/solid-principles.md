@@ -147,7 +147,11 @@ published: false
 
 ## まとめ
 
-todo 全体のまとめ
+以上が「SOLID」の5つの原則です。
+まとめると、基本方針(O)に従って、個々の部品をどう作るのか(S, I)、その部品をどう組み合わせるのか(L)、その上でアプリケーション全体をどういう構造にするのか(D)、ということになります。
+
+原則の名前や原文の説明だけではなかなか分かりにくい「SOLID」ですが、内容自体は理にかなったものです。
+基本的にはこうした方が良いよ、というものですので、設計やコードがイマイチだと思ったときのヒントとして、取り入れられそうなときに取り入れていくのが良いと思います。
 
 ## 参考資料
 
@@ -159,16 +163,3 @@ todo 全体のまとめ
 - [Design Principles and Design Patterns](https://objectmentor.com/resources/articles/Principles_and_Patterns.pdf) (Robert C. Martin, 2000)
 - [The Principles of OOD](http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod) (Uncle Bob, 2005)
 - [Getting a SOLID start.](https://sites.google.com/site/unclebobconsultingllc/getting-a-solid-start) (Uncle Bob, 2009)
-
----
-
-避難訓練の「おかし」は使えるかも
-「S.H.I.E.L.D.」はいまいち
-
-- SOLID の定義
-    - 柔軟で、頑丈で、再利用可能なクラスを設計するための5つの原則
-        - http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod をベースにした自作
-    - オブジェクト指向で用いられる五つの原則
-        - https://ja.wikipedia.org/wiki/SOLID
-    - ソフトウェアの保守性と拡張性を高めるための設計指針を5つにまとめたもの
-        - https://e-words.jp/w/SOLID%E5%8E%9F%E5%89%87.html
